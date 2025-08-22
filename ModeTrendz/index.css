@@ -1,0 +1,148 @@
+body{
+    margin: 0%;
+    overflow-x: hidden;
+    padding: 0%;
+}
+
+.nav-item a{
+    color: white;
+}
+
+.custom-carousel-image {
+    height: 550px;
+    object-fit: cover; /* Ensures the image covers the entire area */
+    filter: brightness(50%);
+}
+.h5{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 500;
+    top: 7%;
+    left: 50%;
+}
+.card-img-top{
+    object-fit: cover;
+    margin: 0%;
+}
+.col-md-4 li a{
+    color: white;
+    text-decoration: none;
+
+}
+
+.container1{
+    height: 300px;
+    width: 100%;
+    background-color: #010408;
+    margin-top: 20px;
+}
+
+.h2{
+    margin-left: 40px;
+  
+}
+.ul{
+    margin-left: 32px;
+}
+
+.p1{
+    margin-left: 40px;
+}
+.p2{
+    color: white;
+    display: flex;
+    justify-content: center;
+   
+}
+
+.over_product{
+   color: rgb(12, 12, 12);
+   margin-top: 15px;
+   margin-left: 10px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-size: 19px;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+}
+
+.custom-img {
+    width: 500px;
+    height: 100px;
+    border-radius: 20px;
+    object-fit: cover; /* Ensures the image covers the entire area */
+}
+
+.btn11{
+    background-color: #1284f5;
+    color: rgb(255, 253, 253);
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 150px; height: 50px;
+    font-weight: bold;
+   
+}
+.btn11:hover{
+    background-color: #fd0d7d;
+    color: white;
+}
+
+.border{
+    width: 95%;
+    margin-left: 30px;
+    height: 100px;
+    border-radius: 20px;
+}
+.cart-item{
+    width: 95%;
+    margin-left: 30px;
+    height: 130px;
+    border-radius: 20px;
+    border: solid black;
+ 
+}
+
+.pic2{
+    width: 70px;
+    height: 70px;
+    border-radius: 20px;
+    margin: 13px 0px 0px 20px;
+    display: inline;
+}
+
+.text1{
+    display: inline;
+    margin: 10px 0px 0px 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.text3{
+    display: inline;
+    margin: 10px 0px 0px 20px;
+    font-size: 20px;
+    font-weight: bold;
+ 
+}
+
+
+
+    .strong1 {
+        display: block; /* Ensure it takes up the full width */
+        margin-left: 20px;
+        margin-top: 10px;
+    
+    }
+.custom-img3{
+    width: 400px;
+    height: 200px;
+    border-radius: 20px;
+    margin: 10px 0px 0px 20px;
+    margin-left: 40px;
+}
+
+.navbar-toggler-icon {
+    color: aliceblue;
+}
